@@ -3,9 +3,8 @@
 ## 💫 About Me  
 - 🎓 Pursuing **IT Engineering** at Don Bosco Institute of Technology  
 - 💻 Passionate about **Software Development, AI & Emerging Technologies**  
-- 🚀 Worked on major projects: **Bill and Box** & **Video-Intuit**  
-- 🔬 Currently building **GyanSetu**, an AI-powered smart learning system  
-- 🌱 Learning **MERN Stack** and improving full-stack development skills  
+- 🚀 Worked on major projects: **Bill and Box**, **Video-Intuit**, **GyanSetu**, **GridGuard**
+
 
 ---
 
@@ -17,9 +16,7 @@
 ![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)  
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)  
-
-**Currently Exploring:**  
+![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)    
 ![MERN](https://img.shields.io/badge/MERN-4caf50?style=for-the-badge&logo=mern&logoColor=white)  
 
 ---
