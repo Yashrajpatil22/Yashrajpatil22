@@ -3,7 +3,7 @@
 ## 💫 About Me  
 - 🎓 Pursuing **IT Engineering** at Don Bosco Institute of Technology  
 - 💻 Passionate about **Software Development, AI & Emerging Technologies**  
-- 🚀 Worked on major projects: **Bill and Box**, **Video-Intuit**, **GyanSetu**, **GridGuard**
+- 🚀 Worked on major projects: **Bill and Box**, **Video-Intuit**, **GyanSetu**, **GridGuard**, **VidTube**, **Smart Queue**
 
 
 ---
